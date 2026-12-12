@@ -23,4 +23,3 @@ Importe este repositório na Vercel. Cada atualização na branch principal vai 
 
 ## Pendências
 
-- Adicionar o PDF do currículo em `assets/` e ligar os botões "Baixar currículo"
