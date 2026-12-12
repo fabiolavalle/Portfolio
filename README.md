@@ -1,5 +1,7 @@
 # Portfólio · Fabíola Valle
 
+No ar em https://fabiolavalle.vercel.app
+
 Site estático do meu portfólio de Product Design. Não precisa de build: é só HTML, CSS e JavaScript.
 
 ## Estrutura
@@ -21,5 +23,4 @@ Importe este repositório na Vercel. Cada atualização na branch principal vai 
 
 ## Pendências
 
-- Trocar `SITE_URL` no `index.html` pelo endereço final, para a imagem de compartilhamento funcionar
 - Adicionar o PDF do currículo em `assets/` e ligar os botões "Baixar currículo"
